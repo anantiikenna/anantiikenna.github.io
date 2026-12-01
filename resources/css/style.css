@@ -368,6 +368,7 @@ main #skill {
   display: flex;
   width: 70%;
   align-self: flex-start;
+  align-items: flex-start;
   flex-wrap: wrap;
   padding: 1rem;
   gap: 2rem;
@@ -474,31 +475,8 @@ main #contact {
 
 
 /* The Modal (background) */
-#vimage1 {
-  display: none; /* Hidden by default */
-}
-
-#vimage2 {
-  display: none; /* Hidden by default */
-}
-
-#vimage3 {
-  display: none; /* Hidden by default */
-}
-
-#vimage4 {
-  display: none; /* Hidden by default */
-}
-
-#vimage5 {
-  display: none; /* Hidden by default */
-}
-
-#vimage6 {
-  display: none; /* Hidden by default */
-}
-
 .posDisplay{
+  display: none; /* Hidden by default */
   position: fixed; /* Stay in place */
   z-index: 5; /* Sit on top */
   padding-top: 100px; /* Location of the box */
@@ -520,7 +498,7 @@ main #contact {
 }
 
 /* Caption of Modal Image */
-#caption1 {
+[id^="caption"] {
   margin: auto;
   display: block;
   width: 80%;
@@ -528,11 +506,10 @@ main #contact {
   text-align: center;
   color: #ccc;
   padding: 10px 0;
-  height: 150px;
 }
 
 /* Add Animation */
-.modal-content, #caption {  
+.modal-content, [id^="caption"] {  
   animation-name: zoom;
   animation-duration: 0.6s;
 }
